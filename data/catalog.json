@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01T08:21:41.543Z",
+  "fetched_at": "2026-12-02T14:55:26.060Z",
   "games": [
     {
       "appid": 3659180,
@@ -120,6 +120,21 @@
       "publisher": "Admia",
       "release_date": "2026年9月14日",
       "release_ts": 1789344000
+    },
+    {
+      "appid": 3916430,
+      "name": "771: Smile and work",
+      "playtime_forever": 0,
+      "rtime_last_played": 0,
+      "visible": true,
+      "played": false,
+      "show_playtime": true,
+      "name_ja": "771: Smile and work",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3916430/8b960132db71c1efbefe192556b4be861d365923/header.jpg?t=1794863380",
+      "developer": "Admia",
+      "publisher": "Admia",
+      "release_date": "2026年11月16日",
+      "release_ts": 1794787200
     },
     {
       "appid": 2366080,
@@ -376,6 +391,21 @@
       "publisher": "Game Studio Inc.",
       "release_date": "2026年8月5日",
       "release_ts": 1785888000
+    },
+    {
+      "appid": 5503640,
+      "name": "Apartment 3502 | 3502号室",
+      "playtime_forever": 0,
+      "rtime_last_played": 0,
+      "visible": true,
+      "played": false,
+      "show_playtime": true,
+      "name_ja": "Apartment 3502 | 3502号室",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5503640/cc338ab2c0abaf4f512ece0656c0f742d9c0ec8a/header.jpg?t=1794841217",
+      "developer": "TADAIMA WORKS",
+      "publisher": "RAYBIS GAMES",
+      "release_date": "2026年11月16日",
+      "release_ts": 1794787200
     },
     {
       "appid": 1172470,
@@ -1970,6 +2000,21 @@
       "publisher": "Notovia",
       "release_date": "2025年12月4日",
       "release_ts": 1764806400
+    },
+    {
+      "appid": 5349710,
+      "name": "IAFT Fear Diagnosis",
+      "playtime_forever": 0,
+      "rtime_last_played": 0,
+      "visible": true,
+      "played": false,
+      "show_playtime": true,
+      "name_ja": "恐応研式 恐怖診断",
+      "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5349710/89eacc729d36d460480976ebd689e11fc811685f/header_japanese.jpg?t=1796124926",
+      "developer": "Hinan Games",
+      "publisher": "Hinan Games",
+      "release_date": "2026年12月1日",
+      "release_ts": 1796083200
     },
     {
       "appid": 3810240,
