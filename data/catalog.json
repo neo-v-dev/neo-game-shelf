@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-05T23:52:06.102Z",
+  "fetched_at": "2026-12-06T23:57:41.400Z",
   "games": [
     {
       "appid": 3659180,
@@ -5331,8 +5331,8 @@
     {
       "appid": 1325860,
       "name": "VTube Studio",
-      "playtime_forever": 20962,
-      "rtime_last_played": 1794098029,
+      "playtime_forever": 21058,
+      "rtime_last_played": 1796539935,
       "visible": false,
       "played": true,
       "show_playtime": true,
